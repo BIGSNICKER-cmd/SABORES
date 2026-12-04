@@ -58,11 +58,8 @@ footer { background: var(--marron); color: var(--crema); text-align: center; pad
 @media (max-width: 900px) { .grid { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 600px) { .grid { grid-template-columns: 1fr; } header { padding: 1rem; } }
 
-/* ===== Página de Inicio (Jorge Ávila) ===== */
-.hero p { margin-bottom: .5rem; }
-.acciones { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1.25rem; }
-.seccion { margin-bottom: 2.5rem; }
-.equipo { list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: .75rem; margin-top: 1rem; }
-.equipo li { background: var(--blanco); border-radius: 8px; padding: .75rem 1rem; box-shadow: 0 2px 8px rgba(0, 0, 0, .12); }
-.equipo strong { display: block; }
-.tarjeta-cuerpo .boton { margin-top: .75rem; }
+/* ===== Página de Restaurantes (Jorge Ávila) ===== */
+.escala-precios { background: var(--blanco); border-left: 6px solid var(--naranja); border-radius: 8px; padding: 1rem 1.25rem; margin-bottom: 2rem; }
+.escala-precios ul { margin: .5rem 0 0 1.25rem; }
+.etiqueta { display: inline-block; background: var(--oliva); color: var(--blanco); font-size: .85rem; font-weight: 600; padding: .1rem .6rem; border-radius: 8px; margin-bottom: .5rem; }
+.llamada { margin-top: 2.5rem; text-align: center; }
