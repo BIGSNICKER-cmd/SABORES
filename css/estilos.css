@@ -57,3 +57,12 @@ footer { background: var(--marron); color: var(--crema); text-align: center; pad
 /* Adaptable: 3 columnas en escritorio, 2 en tableta, 1 en celular */
 @media (max-width: 900px) { .grid { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 600px) { .grid { grid-template-columns: 1fr; } header { padding: 1rem; } }
+
+/* ===== Página de Inicio (Jorge Ávila) ===== */
+.hero p { margin-bottom: .5rem; }
+.acciones { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1.25rem; }
+.seccion { margin-bottom: 2.5rem; }
+.equipo { list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: .75rem; margin-top: 1rem; }
+.equipo li { background: var(--blanco); border-radius: 8px; padding: .75rem 1rem; box-shadow: 0 2px 8px rgba(0, 0, 0, .12); }
+.equipo strong { display: block; }
+.tarjeta-cuerpo .boton { margin-top: .75rem; }
