@@ -4,41 +4,143 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Calificaciones y contacto | Sabores</title>
+  <meta name="description" content="Califica restaurantes del 1 al 10 y escríbenos a Sabores, la guía de reseñas de restaurantes.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Poppins:wght@700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/estilos.css">
 </head>
 <body>
-  <header>
-    <div class="contenedor-header">
+
+  <header class="encabezado">
+    <div class="contenedor barra">
       <a class="logo" href="index.html">Sabores</a>
-      <nav>
-      <ul>
-        <li><a href="index.html">Inicio</a></li>
-        <li><a href="restaurantes.html">Restaurantes</a></li>
-        <li><a href="cafeterias.html">Cafeterías y postres</a></li>
-        <li><a href="comida-rapida.html">Comida rápida</a></li>
-        <li><a href="recomendaciones.html">Recomendaciones</a></li>
-        <li><a href="calificaciones.html" class="activo">Calificaciones y contacto</a></li>
-      </ul>
+      <button class="boton-menu" id="botonMenu" type="button" aria-expanded="false" aria-controls="menuPrincipal">Menú</button>
+      <nav class="menu" id="menuPrincipal" aria-label="Menú principal">
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="restaurantes.html">Restaurantes</a></li>
+          <li><a href="cafeterias.html">Cafeterías y postres</a></li>
+          <li><a href="comida-rapida.html">Comida rápida</a></li>
+          <li><a href="recomendaciones.html">Recomendaciones</a></li>
+          <li><a href="calificaciones.html" class="activo" aria-current="page">Calificaciones y contacto</a></li>
+        </ul>
       </nav>
     </div>
   </header>
-  <main>
-    <!-- Responsable: Abel Balza (rama abel-calificaciones) -->
-    <section class="intro">
-      <h1>Calificaciones y contacto</h1>
-      <p>Califica un lugar del 1 al 10 y escríbenos.</p>
+
+  <main class="contenedor">
+    <h1>Calificaciones y contacto</h1>
+    <p class="intro">Elige un número del 1 al 10 para calificar un lugar y guarda tu voto. Más abajo puedes escribirnos.</p>
+
+    <section aria-labelledby="titulo-calificar">
+      <h2 id="titulo-calificar">Califica un lugar</h2>
+      <div class="rejilla">
+
+        <article class="tarjeta" data-id="fonda-rosa" data-base="9">
+          <img src="img/doñamechiii.jpg.png" alt="Plato de comida casera">
+          <div class="tarjeta-cuerpo">
+            <h3>Fonda Doña Mechi</h3>
+            <p class="dato"><strong>Tipo de comida:</strong> Casera</p>
+            <p class="dato"><strong>Ubicación:</strong> Santiago, Veraguas</p>
+            <p class="dato"><strong>Precio:</strong> $2.50 a $6</p>
+            <p class="nota-sitio">Calificación del sitio: <span class="insignia">9/10</span></p>
+            <p class="opinion">Porciones generosas y sazón de casa. Ideal para el almuerzo.</p>
+            <div class="calificar">
+              <p class="etiqueta-escala" id="etq-fonda-rosa">Tu calificación (1 al 10)</p>
+              <div class="escala" role="group" aria-labelledby="etq-fonda-rosa"></div>
+              <p class="promedio" aria-live="polite"></p>
+              <button type="button" class="boton guardar">Guardar calificación</button>
+              <p class="mensaje" role="status"></p>
+            </div>
+          </div>
+        </article>
+
+        <article class="tarjeta" data-id="Hotel galeria" data-base="8">
+          <img src="img/galeria.jpg.png" alt="Plato de parrilla">
+          <div class="tarjeta-cuerpo">
+            <h3>Hotel galeria</h3>
+            <p class="dato"><strong>Tipo de comida:</strong>  internacional, maricos y tipica panameña</p>
+            <p class="dato"><strong>Ubicación:</strong> Santiago, Veraguas</p>
+            <p class="dato"><strong>Precio:</strong> $5 a $12</p>
+            <p class="nota-sitio">Calificación del sitio: <span class="insignia">8/10</span></p>
+            <p class="opinion">Buena comida y ambiente tranquilo para ir en familia.</p>
+            <div class="calificar">
+              <p class="etiqueta-escala" id="etq-parrilla-sol">Tu calificación (1 al 10)</p>
+              <div class="escala" role="group" aria-labelledby="etq-parrilla-sol"></div>
+              <p class="promedio" aria-live="polite"></p>
+              <button type="button" class="boton guardar">Guardar calificación</button>
+              <p class="mensaje" role="status"></p>
+            </div>
+          </div>
+        </article>
+
+        <article class="tarjeta" data-id="dulce-esquina" data-base="7">
+          <img src="img/plato.svg" alt="Postre de la casa">
+          <div class="tarjeta-cuerpo">
+            <h3>Dulce Esquina</h3>
+            <p class="dato"><strong>Especialidad:</strong> Postres y café</p>
+            <p class="dato"><strong>Ubicación:</strong> David, Chiriquí</p>
+            <p class="dato"><strong>Precio:</strong> $2 a $5</p>
+            <p class="nota-sitio">Calificación del sitio: <span class="insignia">7/10</span></p>
+            <p class="opinion">Buenos postres, pero el local es pequeño y se llena rápido.</p>
+            <div class="calificar">
+              <p class="etiqueta-escala" id="etq-dulce-esquina">Tu calificación (1 al 10)</p>
+              <div class="escala" role="group" aria-labelledby="etq-dulce-esquina"></div>
+              <p class="promedio" aria-live="polite"></p>
+              <button type="button" class="boton guardar">Guardar calificación</button>
+              <p class="mensaje" role="status"></p>
+            </div>
+          </div>
+        </article>
+
+      </div>
     </section>
-    <div class="pendiente">
-      <p>Contenido en construcción. Borra este recuadro cuando agregues el contenido de la sección.</p>
-    </div>
-    <!-- Aquí van el sistema de calificación del 1 al 10 y el formulario de contacto (JavaScript en js/main.js). -->
+
+    <section aria-labelledby="titulo-contacto">
+      <h2 id="titulo-contacto">Contacto</h2>
+      <div class="tarjeta tarjeta-formulario">
+        <form id="formContacto" novalidate>
+          <div class="campo">
+            <label for="nombre">Nombre</label>
+            <input type="text" id="nombre" name="nombre" autocomplete="name" aria-describedby="error-nombre">
+            <p class="error" id="error-nombre"></p>
+          </div>
+          <div class="campo">
+            <label for="correo">Correo electrónico</label>
+            <input type="email" id="correo" name="correo" autocomplete="email" aria-describedby="error-correo">
+            <p class="error" id="error-correo"></p>
+          </div>
+          <div class="campo">
+            <label for="asunto">Asunto</label>
+            <select id="asunto" name="asunto" aria-describedby="error-asunto">
+              <option value="">Selecciona una opción</option>
+              <option value="sugerencia">Sugerir un lugar</option>
+              <option value="correccion">Corregir una reseña</option>
+              <option value="comentario">Comentario sobre el sitio</option>
+            </select>
+            <p class="error" id="error-asunto"></p>
+          </div>
+          <div class="campo">
+            <label for="mensaje">Mensaje</label>
+            <textarea id="mensaje" name="mensaje" rows="5" maxlength="300" aria-describedby="error-mensaje contador"></textarea>
+            <p class="contador" id="contador">0 de 300 caracteres</p>
+            <p class="error" id="error-mensaje"></p>
+          </div>
+          <button type="submit" class="boton">Enviar mensaje</button>
+          <p class="confirmacion" id="confirmacion" role="status"></p>
+        </form>
+      </div>
+    </section>
   </main>
-  <footer>
-    <p>Sabores &middot; Proyecto final de Sistemas Colaborativos &middot; UTP, Centro Regional de Veraguas</p>
-    <p>Jorge Ávila, Ángel Carrera, Daniel Álvarez, Albis Ballesteros y Abel Balza</p>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <p>Sabores, guía de reseñas de restaurantes. Proyecto de Sistemas Colaborativos, UTP Centro Regional de Veraguas.</p>
+      <p>Equipo: Jorge Ávila, Ángel Carrera, Daniel Álvarez, Albis Ballesteros y Abel Balza.</p>
+    </div>
   </footer>
-  <script src="js/main.js"></script>
+
+  <script src="js/calificaciones.js"></script>
 </body>
 </html>
