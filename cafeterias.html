@@ -5,54 +5,107 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Cafeterías y postres | Sabores</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Poppins:wght@700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/estilos.css">
 </head>
 <body>
-  <header>
-    <div class="contenedor-header">
-      <a class="logo" href="index.html">Sabores</a>
-      <nav>
-      <ul>
-        <li><a href="index.html">Inicio</a></li>
-        <li><a href="restaurantes.html">Restaurantes</a></li>
-        <li><a href="cafeterias.html" class="activo">Cafeterías y postres</a></li>
-        <li><a href="comida-rapida.html">Comida rápida</a></li>
-        <li><a href="recomendaciones.html">Recomendaciones</a></li>
-        <li><a href="calificaciones.html">Calificaciones y contacto</a></li>
-      </ul>
-      </nav>
+  <header class="encabezado">
+    <div class="encabezado-barra">
+      <span class="logo">Sabores</span>
+      <button class="menu-boton" type="button" aria-label="Abrir menú">Menú</button>
     </div>
+    <nav class="menu">
+      <a href="index.html">Inicio</a>
+      <a href="restaurantes.html">Restaurantes</a>
+      <a href="cafeterias.html" class="activo">Cafeterías y postres</a>
+      <a href="comida-rapida.html">Comida rápida</a>
+      <a href="recomendaciones.html">Recomendaciones</a>
+      <a href="calificaciones.html">Calificaciones y contacto</a>
+    </nav>
   </header>
-  <main>
-    <!-- Responsable: Ángel Carrera (rama angel-cafeterias) -->
-    <section class="intro">
-      <h1>Cafeterías y postres</h1>
-      <p>Reseñas de cafeterías y postres con especialidad, ubicación y opinión.</p>
-    </section>
-    <div class="pendiente">
-      <p>Contenido en construcción. Borra este recuadro cuando agregues el contenido de la sección.</p>
-    </div>
-    <div class="grid">
-      <!-- Copia este bloque por cada reseña:
+
+  <main class="contenido">
+    <h1>Cafeterías y postres</h1>
+    <p class="intro">Lugares para tomar un buen café, probar un postre y quedarse un rato.</p>
+
+    <section class="rejilla">
       <article class="tarjeta">
-        <img src="img/nombre-del-lugar.jpg" alt="Descripción de la imagen">
+        <img src="img/Cafeteria-Bizcochos.jpeg.jpeg" alt="Mesa con taza de café y pastel">
         <div class="tarjeta-cuerpo">
-          <h3>Nombre del lugar</h3>
-          <p><strong>Tipo de comida:</strong> ...</p>
-          <p><strong>Ubicación:</strong> ...</p>
-          <p><strong>Precio:</strong> ...</p>
-          <p class="calificacion">Calificación: 8/10</p>
-          <p>Opinión breve.</p>
+          <h3>Bizcocho´s Pan & Cafe</h3>
+          <p class="dato">Especialidad: café, desayunos, dulces y emparedados</p>
+          <p class="dato">Ubicación: Aguadulce, Coclé</p>
+          <p class="dato">Precio: $1.5 – $10</p>
+          <p class="nota">10/10</p>
+          <p>Ambiente tranquilo, buen café, porciones generosas de los aperitivos y excelentes precios.</p>
         </div>
       </article>
-      -->
-    </div>
+
+      <article class="tarjeta">
+        <img src="img/Cafeteria-anawa.jpg.jpg" alt="Vitrina con postres variados">
+        <div class="tarjeta-cuerpo">
+          <h3>Anawa's</h3>
+          <p class="dato">Especialidad: Café y bebidas frías creativas</p>
+          <p class="dato">Ubicación: Santiago, Veraguas</p>
+          <p class="dato">Precio: $5 – $10</p>
+          <p class="nota">9/10</p>
+          <p>El espacio tiene un diseño moderno, minimalista y muy acogedor, ideal tanto para trabajar en la laptop como para conversar.</p>
+        </div>
+      </article>
+
+      <article class="tarjeta">
+        <img src="img/Cafeteria central cafe.jpg.jpg" alt="Café con leche y croissant">
+        <div class="tarjeta-cuerpo">
+          <h3>Central Café</h3>
+          <p class="dato">Especialidad: Cafetería tipo bistró con café tradicional, bebidas dulces como el Moca Red Velvet y una fuerte propuesta gastronómica que incluye opciones veganas, ensaladas y repostería casera.</p>
+          <p class="dato">Ubicación: Santiago, Veraguas</p>
+          <p class="dato">Precio: $10 – $15</p>
+          <p class="nota">9/10</p>
+          <p>Puedes ir tanto por una taza rápida como por un almuerzo completo con opciones saludables.</p>
+        </div>
+      </article>
+
+      <article class="tarjeta">
+        <img src="img/Cafeteria Opera Pastry and Coffe Shop.jpg.jpg" alt="Helado artesanal en copa">
+        <div class="tarjeta-cuerpo">
+          <h3>Opera Pastry and Coffe Shop</h3>
+          <p class="dato">Especialidad: Métodos de café filtrado, bebidas con arte latte detallado, pastelería artesanal y desayunos o almuerzos ligeros.</p>
+          <p class="dato">Ubicación: Santiago, Veraguas</p>
+          <p class="dato">Precio: $5 – $10</p>
+          <p class="nota">9/10</p>
+          <p>un concepto diferente y céntrico en Santiago, con precios muy justos y un trato cordial que invita a quedarse un buen rato leyendo o trabajando.</p>
+        </div>
+      </article>
+
+      <article class="tarjeta">
+        <img src="img/Cafeteria kotowa.jpg.jpg" alt="Pendiente">
+        <div class="tarjeta-cuerpo">
+          <h3>Kotowa Coffee</h3>
+          <p class="dato">Café de altura panameño, cold brew con frutas naturales, bebidas de temporada y acompañamientos salados como su empanada artesanal de queso.</p>
+          <p class="dato">Ubicación: Santiago, Veraguas</p>
+          <p class="dato">Precio: $5 – $10</p>
+          <p class="nota">9/10</p>
+          <p>Aunque sus precios son un poco más altos que el promedio local, la consistencia del grano, la limpieza del salón y la facilidad para estacionar hacen que valga la pena.</p>
+        </div>
+      </article>
+
+      <article class="tarjeta">
+        <img src="img/Cafeteria blend.png.png" alt="Pendiente">
+        <div class="tarjeta-cuerpo">
+          <h3>Blend</h3>
+          <p class="dato">Especialidad: Cafés fríos y calientes, açaí bowls, smoothie bowls y snacks saludables.</p>
+          <p class="dato">Ubicación: Santiago, Veraguas</p>
+          <p class="dato">Precio: $5 – $10</p>
+          <p class="nota"> 9/10</p>
+          <p>ambiente relajado en Canto del Llano, el estacionamiento cómodo y detalles originales como las bicicletas licuadoras y los juegos al aire libre que lo hacen ideal para ir con amigos o mascotas.</p>
+        </div>
+      </article>
+    </section>
   </main>
-  <footer>
-    <p>Sabores &middot; Proyecto final de Sistemas Colaborativos &middot; UTP, Centro Regional de Veraguas</p>
-    <p>Jorge Ávila, Ángel Carrera, Daniel Álvarez, Albis Ballesteros y Abel Balza</p>
+
+  <footer class="pie">
+    <p>Sabores · Jorge Ávila, Ángel Carrera, Daniel Álvarez, Albis Ballesteros y Abel Balza</p>
   </footer>
-  <script src="js/main.js"></script>
 </body>
 </html>
